@@ -1,2 +1,2 @@
 _(C) Copyright 2020 HarDClanZ Arseniy "emptiedsoul" Lesin_<br/>
-All documentation available under Creative Commons - Attribution ShareAlike
+All documentation available under [Creative Commons - Attribution ShareAlike](https://creativecommons.org/licenses/by-sa/3.0/legalcode) ([Short terms](https://creativecommons.org/licenses/by-sa/3.0/deed.en))
