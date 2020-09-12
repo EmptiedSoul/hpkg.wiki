@@ -1,0 +1,1 @@
+_(C) Copyright 2020 HarDClanZ Arseniy `emptiedsoul` Lesin_
